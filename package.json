@@ -1,0 +1,18 @@
+{
+  "name": "leetcode-practice",
+  "version": "1.0.0",
+  "description": "算法练习和测试项目 - LeetCode solutions with Jest tests and browser demos",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "new": "node scripts/createAlgorithm.js"
+  },
+  "keywords": ["leetcode", "algorithms", "practice"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
