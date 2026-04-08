@@ -1,11 +1,11 @@
-# 🔢 LeetCode 算法练习项目
+# 🔢 算法练习项目
 
 一个用于算法练习和测试的项目，支持 **Jest 单元测试** 和 **浏览器可视化交互**。
 
 ## 📁 项目结构
 
 ```
-LeeCode/
+ql-algorithm-code/
 ├── algorithms/              # 算法实现目录
 │   ├── array/              # 数组相关算法
 │   ├── string/             # 字符串相关算法

@@ -1,7 +1,7 @@
 # 📁 项目结构说明
 
 ```
-LeeCode/
+ql-algorithm-code/
 │
 ├── 📂 algorithms/                    # 算法实现目录
 │   ├── _template.js                  # 算法文件模板

@@ -1,7 +1,7 @@
 {
-  "name": "leetcode-practice",
+  "name": "ql-algorithm-code-practice",
   "version": "1.0.0",
-  "description": "算法练习和测试项目 - LeetCode solutions with Jest tests and browser demos",
+  "description": "算法练习和测试项目 - algorithm solutions with Jest tests and browser demos",
   "main": "index.js",
   "scripts": {
     "test": "jest",
@@ -9,7 +9,7 @@
     "test:coverage": "jest --coverage",
     "new": "node scripts/createAlgorithm.js"
   },
-  "keywords": ["leetcode", "algorithms", "practice"],
+  "keywords": ["algorithms", "practice"],
   "author": "",
   "license": "ISC",
   "devDependencies": {
